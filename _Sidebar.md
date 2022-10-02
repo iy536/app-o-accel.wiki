@@ -1,3 +1,3 @@
-* **[Home](/iy536/SWE573/wiki)**
+* **[Home](https://github.com/iy536/app-o-accel/wiki)**
 * **[Git Quick Reference](https://github.com/iy536/app-o-accel/wiki/Git-Quick-Reference)**
 
