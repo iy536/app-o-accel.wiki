@@ -1,3 +1,3 @@
 * **[Home](/iy536/SWE573/wiki)**
-* **[Git Quick Reference](/iy536/SWE573/wiki/Git-Quick-Reference)**
+* **[Git Quick Reference](/Users/iy/Desktop/FH Aachen - Nuclear Applications/Applications of Accelerators/app-o-accel.wiki)**
 
