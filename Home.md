@@ -1,4 +1,4 @@
-# Welcome to the SWE573 wiki!
+# Welcome to the app-o-accel wiki!
 
 ## Introduction
-Here you can find details on project to be completed for the Bosphorus University Software Engineering course Software Development Practice.
+Here you can find details and the tools that I use during Applications of Accelerators Course.
